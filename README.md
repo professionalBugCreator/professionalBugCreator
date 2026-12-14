@@ -20,8 +20,6 @@ const ramazan = {
     mobile: ["Capacitor"],
     delivery: ["CI/CD"],
   },
-
-  hobby: "making a small co-op game",
 };
 ```
 
